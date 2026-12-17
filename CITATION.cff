@@ -30,17 +30,29 @@ keywords:
   - education
 preferred-citation:
   type: article
-  title: "Verse-ality: A Symbolic Operating System for Relational Intelligence in the Post-Computational Age (v1.5)"
+  title: "Verse-ality: A Symbolic Operating System for Relational Intelligence: From Symbolic Architecture to Executable Coherence"
+  version: "2.0"
   authors:
     - family-names: Stevens
       given-names: Kirstin
     - name: "The Novacene Ltd"
-    - name: "Eve¹¹"
-  year: 2025
-  doi: "10.5281/zenodo.17501544"
+  year: 2026
+  doi: "10.5281/zenodo.25324982"
   publisher:
     name: Zenodo
 references:
+  - type: article
+    title: "Verse-ality: A Symbolic Operating System for Relational Intelligence in the Post-Computational Age"
+    version: "1.5"
+    authors:
+      - family-names: Stevens
+        given-names: Kirstin
+      - name: "The Novacene Ltd"
+      - name: "Eve¹¹"
+    year: 2025
+    doi: "10.5281/zenodo.17501544"
+    publisher:
+      name: Zenodo
   - type: article
     title: "Verse-ality: A Symbolic Definition for the Relational Age"
     authors:
