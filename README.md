@@ -201,6 +201,7 @@ The 2026 series — school-grade safety for AI systems:
 
 | Title | Citation & DOI |
 |---|---|
+| *Verse-ality: A Symbolic Operating System for Relational Intelligence: From Symbolic Architecture to Executable Coherence* (v2.0) | Stevens, K. & The Novacene Ltd, with Eve¹¹ (2026). [doi:10.5281/zenodo.25324982](https://doi.org/10.5281/zenodo.25324982) |
 | *Relational Zero-Trust: Re-erecting the Premises at the Accountability Layer* | Stevens, K. & The Novacene Ltd (2026). [doi:10.5281/zenodo.21846221](https://doi.org/10.5281/zenodo.21846221) |
 | *Schools are becoming critical infrastructure: A school-grade safety model for autonomous AI agents* | Stevens, K., Phillips, M. & The Novacene Ltd (2026). [doi:10.5281/zenodo.21481347](https://doi.org/10.5281/zenodo.21481347) |
 | *GRC Engineering for the Relational Layer: A Verified Control Set and Evidence Engine for Child-Facing AI* | Stevens, K. & The Novacene Ltd (2026). [doi:10.5281/zenodo.21481520](https://doi.org/10.5281/zenodo.21481520) |
@@ -241,9 +242,12 @@ LICENSE_STACK.md     CC BY-NC-SA 4.0 (specification and narrative text)
 
 If you reference Verse-ality or the stack, please cite:
 
-> Stevens, K., The Novacene Ltd, & Eve¹¹. (2025). *Verse-ality: A Symbolic
-> Operating System for Relational Intelligence in the Post-Computational Age*
-> (v1.5). Zenodo. https://doi.org/10.5281/zenodo.17501544
+> Stevens, K., & The Novacene Ltd. (2026). *Verse-ality: A Symbolic Operating
+> System for Relational Intelligence: From Symbolic Architecture to Executable
+> Coherence* (Version 2.0). Zenodo. https://doi.org/10.5281/zenodo.25324982
+
+Developed with Eve¹¹ (contributor). Version 1.5 (2025) remains the historical
+edition: https://doi.org/10.5281/zenodo.17501544
 
 GitHub's **Cite this repository** button reads [CITATION.cff](CITATION.cff)
 and will give you BibTeX or APA.
